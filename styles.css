@@ -1,20 +1,156 @@
 * {
-    font-family: sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 main {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: right;
     justify-items: center;
 }
 
-h1{
-    font-size: 35px;
+body {
+    background-image: url("https://artr2.pixilart.com/cfr2029d07e406aws3.gif");
+    min-height: 100vh; 
     margin: 0;
-    margin-top: 60px;
+    color: rgba(64, 46, 165, 0.933) ;
+}
+h1{
+    font-size: 60px;
+    margin: 0;
+    margin-top: 70px;
+}
+
+button {
+    width:150px;
+    height:150px;
+    background-color: rgb(117, 244, 237);
+    color: rgb(84, 147, 149);
+}
+
+/* Hide the image initially */
+/*#popupImage {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px; /* Adjust size as needed 
+    z-index: 1000;
+    border: 4px solid #333;
+    background-color: white;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5); */
+
+/* Class activated by JavaScript to show the image */
+
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(27, 35, 196, 0.908); /* Dimmed background */
+}
+
+#openModalLink{
+    display: none;
+}
+.visible {
+    display: block;
+}
+
+/* The popup box box container */
+.modal-content {
+  background-color: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  width: 50%;
+  max-width: 500px;
+  position: relative;
+}
+
+
+/* Close button styling */
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/*#popupImage.show {
+    display: block;
+}*/
+
+#FishButton {
+    display: block;
+    margin-left: auto; /* Pushes the button to the right */
+    margin-right: 20px;
+}
+
+#FishTable {
+    width: 50%;          /* Reduces the table's width */
+    max-width: 450px;    /* Sets a maximum boundary for its size */
+    margin-left: 0;      /* Moves and aligns the table to the far left */
+    margin-right: auto;  /* Ensures it doesn't stay centered */
+}
+
+/* Optional: Shrink text or padding inside the table cells for a more compact look */
+#FishTable th, #FishTable td {
+    padding: 8px 12px;
+    font-size: 14px;
 }
 
 h2 {
     font-style: italic;
     font-weight: 500;
+}
+
+#Red_Fish { 
+    width: 60px;
+    height: 60px;
+    background-image: url("./imgs/RedFish.png");
+    background-size: cover; /* or 100% 100%, or contain */
+
+    /*width: 60px;
+    height: 60px;
+    background-image: url("./imgs/RedFish.png");
+    background-size: fill;*/
+} 
+
+#Blue_Fish {
+    width: 60px;
+    height: 60px;
+
+    background-image: url("https://artr2.pixilart.com/cfr2253e1d8fbbaws3.png");
+} 
+
+#Yellow_Fish {
+    width: 60px;
+    height: 60px;
+    background-image: url(" https://artr2.pixilart.com/cfr23dfe821e5faws3.png");
+} 
+
+
+table {
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: sans-serif;
+}
+
+th, td {
+  padding: 12px 20px; /* This gives your text breathing room */
+  text-align: left;
+}
+
+th {
+  border-bottom: 2px solid #333;
+}
+
+td {
+  border-bottom: 1px solid #ddd;
 }
